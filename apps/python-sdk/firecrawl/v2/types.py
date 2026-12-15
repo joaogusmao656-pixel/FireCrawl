@@ -1359,6 +1359,7 @@ class BatchScrapeResponse(BaseModel):
 class BatchScrapeJob(BaseModel):
     """Batch scrape job status and results."""
 
+    id: Optional[str] = None
     status: Literal["scraping", "completed", "failed", "cancelled"]
     completed: int
     total: int
